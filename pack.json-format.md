@@ -12,5 +12,6 @@ interface PackFormat {
       version: string;
     }
   }
+  mods: any[] // Array type not defined in wiki at the moment
 }
 ```
