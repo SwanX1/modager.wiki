@@ -1,6 +1,4 @@
-# Project Format
-
-### Directory layout
+## Directory layout
 ```
 project
 |-- overrides
@@ -14,7 +12,7 @@ project
 ** - Filename may change
 ```
 
-### pack.json
+## pack.json
 
 The pack.json file in project directories must follow the following format (written as a TypeScript interface):
 ```typescript
