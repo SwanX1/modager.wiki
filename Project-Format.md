@@ -40,6 +40,7 @@ interface Mod {
   slug: string;
   iconUrl: string;
   installedFileId: number;
+  summary: string;
 }
 
 interface Author {
