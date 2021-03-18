@@ -38,6 +38,7 @@ interface Mod {
   categories: Category[];
   primaryCategoryId: number;
   slug: string;
+  iconUrl: string;
 }
 
 interface Author {
