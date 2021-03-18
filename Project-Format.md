@@ -39,6 +39,7 @@ interface Mod {
   primaryCategoryId: number;
   slug: string;
   iconUrl: string;
+  installedFileId: number;
 }
 
 interface Author {
